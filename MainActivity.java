@@ -56,7 +56,7 @@ public class MainActivity extends Activity {
         sv.addView(root);
 
         TextView title = new TextView(this);
-        title.setText("AWL Cheats");
+        title.setText("By: AR Droidplore");
         title.setTextSize(24);
         root.addView(title);
 
